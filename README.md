@@ -57,3 +57,11 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<img width="960" height="504" alt="login png" src="https://github.com/user-attachments/assets/6c262b15-1107-4bee-9435-769c7977a77e" />
+<img width="960" height="504" alt="dashboard-admin png" src="https://github.com/user-attachments/assets/9366d3ab-18f3-4661-93de-15e912de0af4" />
+<img width="960" height="504" alt="dashboard-mahasiswa png" src="https://github.com/user-attachments/assets/ec0eb690-6315-4efd-92d8-c5577b1d464b" />
+<img width="960" height="504" alt="dashboard-pembimbing png" src="https://github.com/user-attachments/assets/e98ea1c6-89b7-4188-8c0f-bdf597150681" />
+<img width="960" height="504" alt="logbook png" src="https://github.com/user-attachments/assets/bb8a1355-bf39-409b-842a-5a788ce11596" />
+<img width="960" height="504" alt="rekap-penilaianakhir png" src="https://github.com/user-attachments/assets/15bf8249-223d-4f4b-be6d-713417edb6f0" />
+<img width="960" height="504" alt="progress-monitoring png" src="https://github.com/user-attachments/assets/69325d69-e32d-40c1-a98d-ac1a4e2f169a" />
+<img width="960" height="504" alt="pendaftaran-verifikasi png" src="https://github.com/user-attachments/assets/73144a75-937d-4caf-82ec-ede89abdbe99" />
